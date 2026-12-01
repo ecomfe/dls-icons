@@ -2,7 +2,7 @@ packages:
   - packages/**
 
 overrides:
-  vite@*: npm:@voidzero-dev/vite-plus-core@1.3.0
+  vite@*: npm:@voidzero-dev/vite-plus-core@1.5.1
   # Keep legacy build-tool dependencies on patched releases within their major.
   braces@<3.0.3: ^3.0.3
   browserslist@<4.28.7: ^4.28.7
@@ -19,4 +19,4 @@ overrides:
 peerDependencyRules:
   allowedVersions:
     # The pinned core alias uses Vite+'s version number.
-    vite: '1.3.0' # renovate: vite-plus-core
+    vite: '1.5.1' # renovate: vite-plus-core
