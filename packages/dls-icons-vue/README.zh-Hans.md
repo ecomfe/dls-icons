@@ -4,6 +4,8 @@
 
 ## 安装
 
+`dls-icons-vue` 从 4.0 起要求 Vue 3.5.44 或更新的 Vue 3 版本。Vue 2 项目可以继续使用 `dls-icons-vue@3`，并选用仍提供安全更新的 Vue 2 发行版。
+
 ```shell
 npm i -D dls-icons-vue
 ```
@@ -12,14 +14,12 @@ npm i -D dls-icons-vue
 
 ### 作为 Vue 组件
 
-[Demo →](https://stackblitz.com/edit/dls-icons-vue-demo?file=src%2FApp.vue)
-
 ```vue
 <template>
 <div class="title">
   <h1>
     Hello Icons
-    <icon-arrow-right style="{ color: '#999', marginLeft: '5px' }" />
+    <icon-arrow-right :style="{ color: '#999', marginLeft: '5px' }" />
   </h1>
 </div>
 </template>
