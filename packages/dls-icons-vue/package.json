@@ -47,6 +47,6 @@
   ],
   "license": "MIT",
   "peerDependencies": {
-    "vue": "^3.5.44"
+    "vue": "2.x"
   }
 }

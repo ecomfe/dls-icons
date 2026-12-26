@@ -2,6 +2,8 @@ packages:
   - packages/**
 
 overrides:
+  # Vue 2 supplies h at render time. Skip installing the peer for the workspace build.
+  dls-icons-vue>vue: '-'
   vite@*: npm:@voidzero-dev/vite-plus-core@1.5.1
   # Keep legacy build-tool dependencies on patched releases within their major.
   braces@<3.0.3: ^3.0.3

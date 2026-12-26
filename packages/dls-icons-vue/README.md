@@ -4,8 +4,6 @@
 
 ## Installation
 
-Starting in 4.0, `dls-icons-vue` requires Vue 3.5.44 or later in the 3.x series. Vue 2 projects can stay on `dls-icons-vue@3` and use a Vue 2 distribution with security support.
-
 ```shell
 npm i -D dls-icons-vue
 ```
@@ -14,12 +12,14 @@ npm i -D dls-icons-vue
 
 ### As Vue component
 
+[Demo →](https://stackblitz.com/edit/dls-icons-vue-demo?file=src%2FApp.vue)
+
 ```vue
 <template>
 <div class="title">
   <h1>
     Hello Icons
-    <icon-arrow-right :style="{ color: '#999', marginLeft: '5px' }" />
+    <icon-arrow-right style="{ color: '#999', marginLeft: '5px' }" />
   </h1>
 </div>
 </template>
