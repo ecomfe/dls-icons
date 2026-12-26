@@ -5,6 +5,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
+  dls-icons-vue>vue: '-'
   vite@*: npm:@voidzero-dev/vite-plus-core@1.5.1
   braces@<3.0.3: ^3.0.3
   browserslist@<4.28.7: ^4.28.7
@@ -125,9 +126,6 @@ importers:
       dls-icons-data:
         specifier: workspace:*
         version: link:../dls-icons-data
-      vue:
-        specifier: 2.x
-        version: 2.0.0
     devDependencies:
       '@babel/core':
         specifier: ^7.29.7
@@ -2909,9 +2907,6 @@ packages:
     peerDependencies:
       typescript: '>=5.0.0'
 
-  vue@2.0.0:
-    resolution: {integrity: sha512-R3ofC6v51hVoSJ7t/lVg6RURSLZAcrf8pabotpFZVqaVEB6s7D+GFFobm/6HXQJU9P7/pNq43ZVFEQdt7PK6YQ==}
-
   vue@3.0.0:
     resolution: {integrity: sha512-ZMrAARZ32sGIaYKr7Fk2GZEBh/VhulSrGxcGBiAvbN4fhjl3tuJyNFbbbLFqGjndbLoBW66I2ECq8ICdvkKdJw==}
 
@@ -5555,8 +5550,6 @@ snapshots:
       '@volar/typescript': 2.4.30(typescript@5.9.3)
       '@vue/language-core': 3.3.14
       typescript: 5.9.3
-
-  vue@2.0.0: {}
 
   vue@3.0.0:
     dependencies:
